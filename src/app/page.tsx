@@ -173,7 +173,7 @@ export default function FaradayPage() {
                 subtitle: "Governed operational observation.",
                 desc: "Beacon is the pre-system observation layer for operations and growth workflows — detecting when operational reality starts to drift before it's been recorded anywhere. Non-authoritative by design.",
                 relationship: "→ Beacon surfaces signals. Faraday governs how those signals may be interpreted and routed by authorized systems.",
-                link: null,
+                link: { label: "beacon.faradaycapitalsystems.com →", href: "https://beacon.faradaycapitalsystems.com" },
               },
             ].map((product) => (
               <div key={product.id} className="bg-card border border-border-hover rounded-2xl px-7 py-9 hover:bg-card-hover hover:border-accent/30 hover:-translate-y-0.5 transition-all duration-300 flex flex-col">
